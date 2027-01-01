@@ -32,7 +32,7 @@ thiserror = { version = "2.0.21", default-features = false }
 # Reference player only (PROV-08: never a dependency of a library crate)
 clap = { version = "4.6.10", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
 pollster = "1.0.3"
-wgpu = "30.0.2"
+wgpu = "31.0.1"
 winit = { version = "0.30.13", default-features = false, features = ["rwh_06", "x11", "wayland", "wayland-dlopen"] }
 zip = { version = "9.8.2", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 
